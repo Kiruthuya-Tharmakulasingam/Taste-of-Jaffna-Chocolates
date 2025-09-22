@@ -1,0 +1,20 @@
+body {
+    background-color: #f5e0c9;
+    color: #442723;
+}
+
+h1 {
+    margin: 20px;
+    color: #3e2723;
+}
+
+
+.border {
+    background-color: #ffe0b2;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
